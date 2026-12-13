@@ -1,0 +1,4 @@
+Model,Threshold,Healthy_FAR (%),Critical_Recall (%) [RUL<=30],Engines_Alerted (%),Mean_Lead_Time (Cycles),Spearman_Rho (Score vs Degradation)
+Isolation Forest,-0.0045,1.83,100.0,100.0,102.3,0.7356
+One-Class SVM,0.0115,0.17,99.68,100.0,77.0,0.7331
+Autoencoder,0.6098,0.0,38.23,65.0,33.0,0.3225

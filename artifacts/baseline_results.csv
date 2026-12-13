@@ -1,0 +1,5 @@
+Model,Val_RMSE,Val_MAE,Val_R2,Test_RMSE (True RUL),Test_MAE (True RUL),Test_R2 (True RUL),Test_NASA_Score,Test_RMSE (Clipped 125),Train_Time (s)
+Gradient Boosting,10.609,7.07,0.9353,12.671,9.346,0.907,206.3,11.356,244.94
+Random Forest,11.316,7.633,0.9264,13.553,10.064,0.8936,249.9,12.254,94.81
+Ridge Regression,15.233,11.7,0.8666,17.279,13.993,0.8271,447.2,15.967,0.04
+Linear Regression,15.316,11.732,0.8652,17.358,14.07,0.8255,454.4,16.044,0.26

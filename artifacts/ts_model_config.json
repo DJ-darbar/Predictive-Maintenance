@@ -1,0 +1,25 @@
+{
+  "best_model_name": "GRU",
+  "subset": "FD001",
+  "window_size": 30,
+  "rul_cap": 125,
+  "sensor_features": [
+    "sensor_2",
+    "sensor_3",
+    "sensor_4",
+    "sensor_7",
+    "sensor_8",
+    "sensor_9",
+    "sensor_11",
+    "sensor_12",
+    "sensor_13",
+    "sensor_14",
+    "sensor_15",
+    "sensor_17",
+    "sensor_20",
+    "sensor_21"
+  ],
+  "val_rmse": 11.6,
+  "test_rmse": 14.703,
+  "test_nasa_score": 408.8
+}

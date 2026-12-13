@@ -1,0 +1,101 @@
+unit_number,predicted_rul,effective_rul,anomaly_status,priority_level,severity_label,action_en,action_fa,risk_score,escalated_by_anomaly,top_sensors,rationale
+20,13.6,0.0,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,100.0,True,-,Effective RUL (0.0 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+31,10.0,0.0,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,100.0,True,-,Effective RUL (0.0 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+34,6.3,0.0,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,100.0,True,-,Effective RUL (0.0 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+35,8.6,0.0,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,100.0,True,-,Effective RUL (0.0 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+42,13.7,0.0,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,100.0,True,-,Effective RUL (0.0 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+56,13.6,0.0,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,100.0,True,-,Effective RUL (0.0 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+66,12.2,0.0,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,100.0,True,-,Effective RUL (0.0 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+68,9.3,0.0,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,100.0,True,-,Effective RUL (0.0 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+76,7.7,0.0,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,100.0,True,-,Effective RUL (0.0 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+81,7.0,0.0,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,100.0,True,-,Effective RUL (0.0 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+82,9.5,0.0,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,100.0,True,-,Effective RUL (0.0 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+100,14.0,0.0,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,100.0,True,-,Effective RUL (0.0 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+24,17.3,2.3,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,100.0,True,-,Effective RUL (2.3 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+41,18.7,3.7,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,100.0,True,-,Effective RUL (3.7 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+49,19.6,4.6,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,100.0,True,-,Effective RUL (4.6 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+37,20.1,5.1,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,100.0,True,-,Effective RUL (5.1 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+90,22.2,7.2,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,96.4,True,-,Effective RUL (7.2 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+61,23.9,8.9,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,92.5,True,-,Effective RUL (8.9 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+36,24.7,9.7,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,90.8,True,-,Effective RUL (9.7 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+92,26.3,11.3,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,87.4,True,-,Effective RUL (11.3 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+18,27.5,12.5,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,85.0,True,-,Effective RUL (12.5 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+53,28.2,13.2,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,83.6,True,-,Effective RUL (13.2 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+64,29.5,14.5,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,81.1,True,-,Effective RUL (14.5 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+77,30.9,15.9,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,78.5,True,-,Effective RUL (15.9 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+58,31.5,16.5,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,77.4,True,-,Effective RUL (16.5 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+40,33.7,18.7,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,73.6,True,-,Effective RUL (18.7 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+52,34.3,19.3,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,72.6,True,-,Effective RUL (19.3 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+46,34.8,19.8,ALERT (Sustained Anomaly),1,CRITICAL,Immediate Inspection & Grounding,بررسی فوری,71.8,True,-,Effective RUL (19.8 cycles) is below critical threshold (20.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+91,40.4,25.4,ALERT (Sustained Anomaly),2,HIGH,Schedule Preventive Maintenance,برنامه‌ریزی تعمیر,63.4,True,-,Effective RUL (25.4 cycles) entered maintenance window (20.0–50.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+94,46.0,31.0,ALERT (Sustained Anomaly),2,HIGH,Schedule Preventive Maintenance,برنامه‌ریزی تعمیر,56.2,True,-,Effective RUL (31.0 cycles) entered maintenance window (20.0–50.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+17,47.1,32.1,ALERT (Sustained Anomaly),2,HIGH,Schedule Preventive Maintenance,برنامه‌ریزی تعمیر,55.0,True,-,Effective RUL (32.1 cycles) entered maintenance window (20.0–50.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+38,48.1,33.1,ALERT (Sustained Anomaly),2,HIGH,Schedule Preventive Maintenance,برنامه‌ریزی تعمیر,53.8,True,-,Effective RUL (33.1 cycles) entered maintenance window (20.0–50.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+32,48.4,33.4,ALERT (Sustained Anomaly),2,HIGH,Schedule Preventive Maintenance,برنامه‌ریزی تعمیر,53.5,True,-,Effective RUL (33.4 cycles) entered maintenance window (20.0–50.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+62,52.4,37.4,ALERT (Sustained Anomaly),2,HIGH,Schedule Preventive Maintenance,برنامه‌ریزی تعمیر,49.3,True,-,Effective RUL (37.4 cycles) entered maintenance window (20.0–50.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+3,52.9,37.9,ALERT (Sustained Anomaly),2,HIGH,Schedule Preventive Maintenance,برنامه‌ریزی تعمیر,48.9,True,-,Effective RUL (37.9 cycles) entered maintenance window (20.0–50.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+72,60.4,45.4,ALERT (Sustained Anomaly),2,HIGH,Schedule Preventive Maintenance,برنامه‌ریزی تعمیر,42.3,True,-,Effective RUL (45.4 cycles) entered maintenance window (20.0–50.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+93,63.4,48.4,ALERT (Sustained Anomaly),2,HIGH,Schedule Preventive Maintenance,برنامه‌ریزی تعمیر,40.1,True,-,Effective RUL (48.4 cycles) entered maintenance window (20.0–50.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+43,51.9,51.9,WATCH (Transient Spike),3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,22.7,False,-,Effective RUL (51.9 cycles) indicates early wear (50.0–100.0).
+98,74.1,59.1,ALERT (Sustained Anomaly),3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,33.5,True,-,Effective RUL (59.1 cycles) indicates early wear (50.0–100.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+84,62.6,62.6,WATCH (Transient Spike),3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,16.7,False,-,Effective RUL (62.6 cycles) indicates early wear (50.0–100.0).
+21,62.7,62.7,NORMAL,3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,16.7,False,-,Effective RUL (62.7 cycles) indicates early wear (50.0–100.0).
+79,62.9,62.9,NORMAL,3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,16.6,False,-,Effective RUL (62.9 cycles) indicates early wear (50.0–100.0).
+13,73.8,73.8,NORMAL,3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,12.1,False,-,Effective RUL (73.8 cycles) indicates early wear (50.0–100.0).
+27,77.2,77.2,NORMAL,3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,11.0,False,-,Effective RUL (77.2 cycles) indicates early wear (50.0–100.0).
+10,78.6,78.6,NORMAL,3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,10.6,False,-,Effective RUL (78.6 cycles) indicates early wear (50.0–100.0).
+12,81.5,81.5,WATCH (Transient Spike),3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,9.7,False,-,Effective RUL (81.5 cycles) indicates early wear (50.0–100.0).
+86,84.1,84.1,WATCH (Transient Spike),3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,9.0,False,-,Effective RUL (84.1 cycles) indicates early wear (50.0–100.0).
+19,85.3,85.3,NORMAL,3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,8.7,False,-,Effective RUL (85.3 cycles) indicates early wear (50.0–100.0).
+29,86.2,86.2,NORMAL,3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,8.5,False,-,Effective RUL (86.2 cycles) indicates early wear (50.0–100.0).
+63,87.3,87.3,WATCH (Transient Spike),3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,8.3,False,-,Effective RUL (87.3 cycles) indicates early wear (50.0–100.0).
+30,88.2,88.2,NORMAL,3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,8.0,False,-,Effective RUL (88.2 cycles) indicates early wear (50.0–100.0).
+45,88.2,88.2,WATCH (Transient Spike),3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,8.0,False,-,Effective RUL (88.2 cycles) indicates early wear (50.0–100.0).
+4,88.3,88.3,WATCH (Transient Spike),3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,8.0,False,-,Effective RUL (88.3 cycles) indicates early wear (50.0–100.0).
+75,88.4,88.4,NORMAL,3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,8.0,False,-,Effective RUL (88.4 cycles) indicates early wear (50.0–100.0).
+80,89.5,89.5,WATCH (Transient Spike),3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,7.8,False,-,Effective RUL (89.5 cycles) indicates early wear (50.0–100.0).
+5,89.6,89.6,WATCH (Transient Spike),3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,7.7,False,-,Effective RUL (89.6 cycles) indicates early wear (50.0–100.0).
+11,105.3,90.3,ALERT (Sustained Anomaly),3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,22.6,True,-,Effective RUL (90.3 cycles) indicates early wear (50.0–100.0). [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+8,91.0,91.0,NORMAL,3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,7.4,False,-,Effective RUL (91.0 cycles) indicates early wear (50.0–100.0).
+97,92.8,92.8,WATCH (Transient Spike),3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,7.1,False,-,Effective RUL (92.8 cycles) indicates early wear (50.0–100.0).
+67,95.1,95.1,NORMAL,3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,6.6,False,-,Effective RUL (95.1 cycles) indicates early wear (50.0–100.0).
+16,97.5,97.5,NORMAL,3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,6.2,False,-,Effective RUL (97.5 cycles) indicates early wear (50.0–100.0).
+48,99.2,99.2,NORMAL,3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,5.9,False,-,Effective RUL (99.2 cycles) indicates early wear (50.0–100.0).
+28,99.3,99.3,NORMAL,3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,5.9,False,-,Effective RUL (99.3 cycles) indicates early wear (50.0–100.0).
+7,99.8,99.8,NORMAL,3,MEDIUM,Enhanced Condition Monitoring,پایش دقیق‌تر,5.8,False,-,Effective RUL (99.8 cycles) indicates early wear (50.0–100.0).
+57,100.6,100.6,NORMAL,4,LOW,Normal Monitoring,پایش عادی,5.6,False,-,Effective RUL (100.6 cycles) is comfortably above 100.0 cycles.
+6,102.3,102.3,NORMAL,4,LOW,Normal Monitoring,پایش عادی,5.4,False,-,Effective RUL (102.3 cycles) is comfortably above 100.0 cycles.
+15,103.2,103.2,NORMAL,4,LOW,Normal Monitoring,پایش عادی,5.2,False,-,Effective RUL (103.2 cycles) is comfortably above 100.0 cycles.
+74,103.3,103.3,NORMAL,4,LOW,Normal Monitoring,پایش عادی,5.2,False,-,Effective RUL (103.3 cycles) is comfortably above 100.0 cycles.
+70,104.5,104.5,NORMAL,4,LOW,Normal Monitoring,پایش عادی,5.1,False,-,Effective RUL (104.5 cycles) is comfortably above 100.0 cycles.
+14,121.0,106.0,ALERT (Sustained Anomaly),4,LOW,Normal Monitoring,پایش عادی,19.8,True,-,Effective RUL (106.0 cycles) is comfortably above 100.0 cycles. [Escalated by sustained Anomaly ALERT: -15 cycles safety margin]
+50,106.8,106.8,NORMAL,4,LOW,Normal Monitoring,پایش عادی,4.7,False,-,Effective RUL (106.8 cycles) is comfortably above 100.0 cycles.
+55,107.0,107.0,NORMAL,4,LOW,Normal Monitoring,پایش عادی,4.7,False,-,Effective RUL (107.0 cycles) is comfortably above 100.0 cycles.
+51,108.4,108.4,NORMAL,4,LOW,Normal Monitoring,پایش عادی,4.5,False,-,Effective RUL (108.4 cycles) is comfortably above 100.0 cycles.
+73,108.4,108.4,NORMAL,4,LOW,Normal Monitoring,پایش عادی,4.5,False,-,Effective RUL (108.4 cycles) is comfortably above 100.0 cycles.
+23,109.8,109.8,NORMAL,4,LOW,Normal Monitoring,پایش عادی,4.3,False,-,Effective RUL (109.8 cycles) is comfortably above 100.0 cycles.
+95,109.9,109.9,NORMAL,4,LOW,Normal Monitoring,پایش عادی,4.3,False,-,Effective RUL (109.9 cycles) is comfortably above 100.0 cycles.
+71,110.0,110.0,NORMAL,4,LOW,Normal Monitoring,پایش عادی,4.3,False,-,Effective RUL (110.0 cycles) is comfortably above 100.0 cycles.
+99,110.1,110.1,NORMAL,4,LOW,Normal Monitoring,پایش عادی,4.3,False,-,Effective RUL (110.1 cycles) is comfortably above 100.0 cycles.
+96,110.4,110.4,NORMAL,4,LOW,Normal Monitoring,پایش عادی,4.3,False,-,Effective RUL (110.4 cycles) is comfortably above 100.0 cycles.
+54,110.8,110.8,NORMAL,4,LOW,Normal Monitoring,پایش عادی,4.2,False,-,Effective RUL (110.8 cycles) is comfortably above 100.0 cycles.
+44,112.2,112.2,NORMAL,4,LOW,Normal Monitoring,پایش عادی,4.1,False,-,Effective RUL (112.2 cycles) is comfortably above 100.0 cycles.
+69,112.8,112.8,NORMAL,4,LOW,Normal Monitoring,پایش عادی,4.0,False,-,Effective RUL (112.8 cycles) is comfortably above 100.0 cycles.
+60,112.9,112.9,NORMAL,4,LOW,Normal Monitoring,پایش عادی,4.0,False,-,Effective RUL (112.9 cycles) is comfortably above 100.0 cycles.
+59,113.6,113.6,NORMAL,4,LOW,Normal Monitoring,پایش عادی,3.9,False,-,Effective RUL (113.6 cycles) is comfortably above 100.0 cycles.
+83,114.3,114.3,NORMAL,4,LOW,Normal Monitoring,پایش عادی,3.8,False,-,Effective RUL (114.3 cycles) is comfortably above 100.0 cycles.
+26,114.5,114.5,NORMAL,4,LOW,Normal Monitoring,پایش عادی,3.8,False,-,Effective RUL (114.5 cycles) is comfortably above 100.0 cycles.
+87,116.6,116.6,NORMAL,4,LOW,Normal Monitoring,پایش عادی,3.6,False,-,Effective RUL (116.6 cycles) is comfortably above 100.0 cycles.
+2,118.3,118.3,NORMAL,4,LOW,Normal Monitoring,پایش عادی,3.4,False,-,Effective RUL (118.3 cycles) is comfortably above 100.0 cycles.
+88,118.3,118.3,NORMAL,4,LOW,Normal Monitoring,پایش عادی,3.4,False,-,Effective RUL (118.3 cycles) is comfortably above 100.0 cycles.
+1,119.2,119.2,NORMAL,4,LOW,Normal Monitoring,پایش عادی,3.3,False,-,Effective RUL (119.2 cycles) is comfortably above 100.0 cycles.
+65,119.9,119.9,NORMAL,4,LOW,Normal Monitoring,پایش عادی,3.3,False,-,Effective RUL (119.9 cycles) is comfortably above 100.0 cycles.
+89,120.4,120.4,NORMAL,4,LOW,Normal Monitoring,پایش عادی,3.2,False,-,Effective RUL (120.4 cycles) is comfortably above 100.0 cycles.
+47,121.2,121.2,NORMAL,4,LOW,Normal Monitoring,پایش عادی,3.1,False,-,Effective RUL (121.2 cycles) is comfortably above 100.0 cycles.
+39,121.4,121.4,NORMAL,4,LOW,Normal Monitoring,پایش عادی,3.1,False,-,Effective RUL (121.4 cycles) is comfortably above 100.0 cycles.
+9,122.9,122.9,NORMAL,4,LOW,Normal Monitoring,پایش عادی,3.0,False,-,Effective RUL (122.9 cycles) is comfortably above 100.0 cycles.
+25,123.5,123.5,NORMAL,4,LOW,Normal Monitoring,پایش عادی,2.9,False,-,Effective RUL (123.5 cycles) is comfortably above 100.0 cycles.
+33,123.5,123.5,WATCH (Transient Spike),4,LOW,Normal Monitoring,پایش عادی,2.9,False,-,Effective RUL (123.5 cycles) is comfortably above 100.0 cycles.
+78,123.7,123.7,WATCH (Transient Spike),4,LOW,Normal Monitoring,پایش عادی,2.9,False,-,Effective RUL (123.7 cycles) is comfortably above 100.0 cycles.
+85,124.1,124.1,NORMAL,4,LOW,Normal Monitoring,پایش عادی,2.9,False,-,Effective RUL (124.1 cycles) is comfortably above 100.0 cycles.
+22,125.0,125.0,NORMAL,4,LOW,Normal Monitoring,پایش عادی,2.8,False,-,Effective RUL (125.0 cycles) is comfortably above 100.0 cycles.
