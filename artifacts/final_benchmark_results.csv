@@ -1,9 +1,10 @@
-Rank,Model,Paradigm,Val_RMSE,Val_MAE,Val_R2,Test_RMSE (True RUL),Test_MAE (True RUL),Test_R2 (True RUL),Test_NASA_Score,Train_Time (s)
-1,Gradient Boosting,Tabular (Stage 5),10.609,7.07,0.9353,12.671,9.346,0.907,206.3,244.94
-2,Random Forest,Tabular (Stage 5),11.316,7.633,0.9264,13.553,10.064,0.8936,249.9,94.81
-3,GRU,Time-Series DL (Stage 6),11.6,8.428,0.9228,14.703,10.628,0.8748,408.8,433.95
-4,LSTM,Time-Series DL (Stage 6),11.832,8.712,0.9197,15.144,11.207,0.8672,416.8,196.37
-5,CNN-LSTM,Time-Series DL (Stage 6),13.798,10.39,0.8908,15.751,11.578,0.8563,328.3,46.37
-6,Ridge Regression,Tabular (Stage 5),15.233,11.7,0.8666,17.279,13.993,0.8271,447.2,0.04
-7,Linear Regression,Tabular (Stage 5),15.316,11.732,0.8652,17.358,14.07,0.8255,454.4,0.26
-8,1D CNN,Time-Series DL (Stage 6),16.795,12.597,0.8382,19.288,14.965,0.7846,661.5,98.91
+| Rank | Model | Paradigm | Val RMSE | Test RMSE (True RUL) | Test MAE | Test $R^2$ | Test NASA Score | Train Time (s) |
+| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1** | **Gradient Boosting** | Tabular (Stage 5) | **10.609** | **12.671** | **9.346** | **0.9070** | **206.3** | 244.94 |
+| **2** | **Random Forest** | Tabular (Stage 5) | 11.316 | 13.553 | 10.064 | 0.8936 | 249.9 | 94.81 |
+| **3** | **GRU** | Time-Series DL (Stage 6) | 11.600 | 14.703 | 10.628 | 0.8748 | 408.8 | 433.95 |
+| **4** | **LSTM** | Time-Series DL (Stage 6) | 11.832 | 15.144 | 11.207 | 0.8672 | 416.8 | 196.37 |
+| **5** | **CNN-LSTM** | Time-Series DL (Stage 6) | 13.798 | 15.751 | 11.578 | 0.8563 | 328.3 | 46.37 |
+| **6** | **Ridge Regression** | Tabular (Stage 5) | 15.233 | 17.279 | 13.993 | 0.8271 | 447.2 | 0.04 |
+| **7** | **Linear Regression** | Tabular (Stage 5) | 15.316 | 17.358 | 14.070 | 0.8255 | 454.4 | 0.26 |
+| **8** | **1D CNN** | Time-Series DL (Stage 6) | 16.795 | 19.288 | 14.965 | 0.7846 | 661.5 | 98.91 |
