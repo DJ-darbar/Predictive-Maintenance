@@ -1,4 +1,5 @@
 # ✈️ Intelligent Predictive Maintenance System (IPMS)
+
 ### سیستم هوشمند نگهداری و تعمیرات پیش‌بینانه (تخمین RUL، تشخیص ناهنجاری و هوش مصنوعی توضیح‌پذیر)
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)
@@ -113,7 +114,7 @@ Predictive-Maintenance/
 
 ## 4. Dataset Source & Terms of Use | منبع دیتاست و شرایط استفاده
 
-- **Dataset:** NASA C-MAPSS (*Commercial Modular Aero-Propulsion System Simulation*) — Turbofan Engine Degradation Simulation Dataset (`FD001` primary benchmark, extensible to `FD002`–`FD004`).
+- **Dataset:** NASA C-MAPSS (_Commercial Modular Aero-Propulsion System Simulation_) — Turbofan Engine Degradation Simulation Dataset (`FD001` primary benchmark, extensible to `FD002`–`FD004`).
 - **Source:** NASA Prognostics Data Repository (public domain / open research dataset by NASA Ames Research Center).
 - **Terms:** Raw dataset files (`data/*.txt`) are **not** committed to this repository. Follow [`data/README.md`](data/README.md) to download and place the files locally.
 
@@ -123,7 +124,7 @@ Predictive-Maintenance/
 
 To guarantee **zero data leakage**, all transformers in [`preprocessing_pipeline.py`](preprocessing_pipeline.py) are fitted strictly on the training split:
 
-1. **Engine-Level Splitting:** `GroupShuffleSplit` on `unit_number` (80% Train / 20% Validation engines) — performed *before* scaling and *before* sliding-window construction.
+1. **Engine-Level Splitting:** `GroupShuffleSplit` on `unit_number` (80% Train / 20% Validation engines) — performed _before_ scaling and _before_ sliding-window construction.
 2. **Statistical Constant-Feature Removal:** Drops 7 constant/quasi-constant sensors (`sensor_1, 5, 6, 10, 16, 18, 19`) and constant operational settings in `FD001`, retaining **14 informative sensors**.
 3. **Piecewise Linear RUL Target:** $RUL = \min(T_{\text{failure}} - t,\ 125)$ to focus model capacity on the active degradation phase.
 4. **Per-Engine Temporal Features (Tabular):** Rolling Mean & Std (windows 5, 15), EWMA (`span=10`), Sensor Differences (lags 1, 5), Initial Healthy Baseline Drift, and Cycle features.
@@ -134,66 +135,79 @@ To guarantee **zero data leakage**, all transformers in [`preprocessing_pipeline
 
 ## 6. Evaluated Models | مدل‌های بررسی‌شده
 
-| Paradigm | Models | Purpose |
-| :--- | :--- | :--- |
-| **Tabular Baselines** | Linear Regression, Ridge Regression, Random Forest, Gradient Boosting, **XGBoost** | Establish reproducible benchmarks on engineered per-cycle features |
-| **Time-Series Deep Learning** | **LSTM**, **GRU**, **1D CNN**, **CNN-LSTM** | Capture multi-cycle temporal degradation trajectories directly |
-| **Anomaly Detection** | **Isolation Forest**, **One-Class SVM**, **PyTorch Autoencoder** | Unsupervised/novelty early-warning alerts trained on healthy cycles |
+| Paradigm                      | Models                                                                             | Purpose                                                             |
+| :---------------------------- | :--------------------------------------------------------------------------------- | :------------------------------------------------------------------ |
+| **Tabular Baselines**         | Linear Regression, Ridge Regression, Random Forest, Gradient Boosting, **XGBoost** | Establish reproducible benchmarks on engineered per-cycle features  |
+| **Time-Series Deep Learning** | **LSTM**, **GRU**, **1D CNN**, **CNN-LSTM**                                        | Capture multi-cycle temporal degradation trajectories directly      |
+| **Anomaly Detection**         | **Isolation Forest**, **One-Class SVM**, **PyTorch Autoencoder**                   | Unsupervised/novelty early-warning alerts trained on healthy cycles |
 
 ---
 
 ## 7. Benchmark Results | نتایج واقعی و مقایسه مدل‌ها
 
-All 9 RUL models are evaluated under an identical protocol using **MAE**, **RMSE**, **$R^2$**, and the official asymmetric **NASA PHM Score** (which penalizes *late* predictions more harshly than *early* predictions).  
-Complete machine-readable metrics are exported to [`artifacts/final_benchmark_results.csv`](artifacts/final_benchmark_results.csv) and analyzed in detail in [`Model_Benchmark_Report.md`](Model_Benchmark_Report.md).
+All 8 RUL models were evaluated on `NASA C-MAPSS FD001` under an identical leak-free protocol using **RMSE**, **MAE**, **$R^2$**, and the official asymmetric **NASA PHM Score** (which penalizes _late_ predictions more harshly than _early_ predictions).  
+Complete machine-readable metrics are exported to [`artifacts/final_benchmark_results.csv`](artifacts/final_benchmark_results.csv) and analyzed in [`Model_Benchmark_Report.md`](Model_Benchmark_Report.md).
 
-| Rank | Model | Paradigm | Val RMSE | Test RMSE (True RUL) | Test MAE | Test $R^2$ | Test NASA Score |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| 1 | *(Fill from `artifacts/final_benchmark_results.csv`)* | Time-Series / Tabular | — | — | — | — | — |
-| 2 | XGBoost | Tabular | — | — | — | — | — |
-| 3 | Gradient Boosting | Tabular | — | — | — | — | — |
-| 4 | LSTM / GRU / 1D CNN / CNN-LSTM | Time-Series DL | — | — | — | — | — |
-| 5 | Random Forest | Tabular | — | — | — | — | — |
-| 6 | Ridge / Linear Regression | Tabular | — | — | — | — | — |
+| Rank  | Model                 | Paradigm                 |  Val RMSE  | Test RMSE (True RUL) | Test MAE  | Test $R^2$ | Test NASA Score | Train Time (s) |
+| :---: | :-------------------- | :----------------------- | :--------: | :------------------: | :-------: | :--------: | :-------------: | :------------: |
+| **1** | **Gradient Boosting** | Tabular (Stage 5)        | **10.609** |      **12.671**      | **9.346** | **0.9070** |    **206.3**    |     244.94     |
+| **2** | **Random Forest**     | Tabular (Stage 5)        |   11.316   |        13.553        |  10.064   |   0.8936   |      249.9      |     94.81      |
+| **3** | **GRU**               | Time-Series DL (Stage 6) |   11.600   |        14.703        |  10.628   |   0.8748   |      408.8      |     433.95     |
+| **4** | **LSTM**              | Time-Series DL (Stage 6) |   11.832   |        15.144        |  11.207   |   0.8672   |      416.8      |     196.37     |
+| **5** | **CNN-LSTM**          | Time-Series DL (Stage 6) |   13.798   |        15.751        |  11.578   |   0.8563   |      328.3      |     46.37      |
+| **6** | **Ridge Regression**  | Tabular (Stage 5)        |   15.233   |        17.279        |  13.993   |   0.8271   |      447.2      |      0.04      |
+| **7** | **Linear Regression** | Tabular (Stage 5)        |   15.316   |        17.358        |  14.070   |   0.8255   |      454.4      |      0.26      |
+| **8** | **1D CNN**            | Time-Series DL (Stage 6) |   16.795   |        19.288        |  14.965   |   0.7846   |      661.5      |     98.91      |
 
 ---
 
 ## 8. Comparison Charts & Explainability | نمودارهای مقایسه و توضیح‌پذیری
 
 ### 1. Model Benchmark Across 4 Metrics (RMSE, MAE, R², NASA PHM Score)
+
 ![Model Benchmark 4 Metrics](artifacts/benchmark_plots/02_final_benchmark_4metrics.png)
 
 ### 2. Risk–Accuracy Trade-off & Generalization Analysis
+
 ![RMSE vs NASA Score and Generalization](artifacts/benchmark_plots/03_rmse_vs_nasa_and_generalization.png)
 
 ### 3. Local SHAP Explanation (Critical Engine)
+
 ![SHAP Local Critical Engine](artifacts/xai_plots/03_shap_local_critical_engine.png)
 
 ### 4. 2D Integrated Gradients (`Time × Sensor` Attribution)
+
 ![2D Integrated Gradients](artifacts/xai_plots/04_integrated_gradients_2d.png)
 
 ### 5. Resource-Constrained Maintenance Bay Gantt Schedule
+
 ![Maintenance Bay Gantt Chart](artifacts/decision_plots/02_maintenance_gantt_chart.png)
 
 <details>
 <summary><b>📊 View Additional Diagnostic, XAI & Fleet Plots (6 More Charts)</b></summary>
 
 #### NASA Asymmetric Scoring Curve
+
 ![NASA Asymmetric Score Curve](artifacts/benchmark_plots/01_nasa_asymmetric_score_curve.png)
 
 #### Global Permutation Importance
+
 ![Permutation Importance](artifacts/xai_plots/01_permutation_importance.png)
 
 #### Global SHAP Beeswarm Summary
+
 ![SHAP Global Beeswarm](artifacts/xai_plots/02_shap_global_beeswarm.png)
 
 #### Feature & Temporal Occlusion Analysis
+
 ![Feature and Temporal Occlusion](artifacts/xai_plots/05_feature_and_temporal_occlusion.png)
 
 #### XAI Faithfulness Audit
+
 ![XAI Faithfulness Audit](artifacts/xai_plots/06_xai_faithfulness_audit.png)
 
 #### Fleet Maintenance Decision Summary
+
 ![Fleet Decision Summary](artifacts/decision_plots/01_fleet_decision_summary.png)
 
 </details>
@@ -203,6 +217,7 @@ Complete machine-readable metrics are exported to [`artifacts/final_benchmark_re
 ## 9. Interactive Dashboard | تصاویر Dashboard
 
 The Streamlit dashboard ([`app.py`](app.py)) brings the entire pipeline into an interactive operational console:
+
 - Real-time **Effective RUL Gauge**, risk score (`0–100`), and bilingual maintenance recommendation
 - **Sensor Degradation Trends** & **Anomaly Detection Alert Timeline**
 - **Local XAI Attribution Breakdown** explaining which sensors drove a low RUL prediction
@@ -210,12 +225,15 @@ The Streamlit dashboard ([`app.py`](app.py)) brings the entire pipeline into an 
 - **3 Input Modes:** Fleet selector (`Test FD001`), Engine CSV/TXT upload, and Live What-If Sensor Simulator
 
 ### 1. Engine Health, RUL Gauge & Maintenance Decision (Critical Unit)
+
 ![Engine Health Dashboard](assets/dashboard_health.png)
 
 ### 2. Explainable AI (XAI) Local Sensor Attribution
+
 ![Explainable AI Dashboard](assets/dashboard_xai.png)
 
 ### 3. Fleet Overview & Resource-Constrained Maintenance Gantt Schedule
+
 ![Fleet Maintenance Scheduling](assets/dashboard_scheduling.png)
 
 ---
@@ -256,7 +274,7 @@ python -m streamlit run app.py
 1. **Simulated Benchmark Data:** NASA C-MAPSS is a high-fidelity simulation; real industrial telemetry often includes missing packets, sensor calibration drift, and unmodeled maintenance interventions.
 2. **Single-Regime Primary Focus (`FD001`):** Core pipelines are validated on `FD001` (1 operating condition, 1 fault mode). Generalizing to `FD002`–`FD004` requires operating-regime clustering/normalization.
 3. **Unlabeled Anomalies:** C-MAPSS lacks ground-truth per-cycle anomaly labels; Stage 7 evaluates anomaly detectors using degradation-proxy metrics rather than true fault-event labels.
-4. **XAI $\neq$ Physical Causality:** SHAP and Integrated Gradients measure *model attribution*, not physical root cause—especially under strong sensor multicollinearity.
+4. **XAI $\neq$ Physical Causality:** SHAP and Integrated Gradients measure _model attribution_, not physical root cause—especially under strong sensor multicollinearity.
 5. **Demo Decision Thresholds:** Default RUL thresholds (`<20`, `20–50`, `50–100`, `>100`) and cost figures in `decision_engine.py` are illustrative demo defaults and must be calibrated to real-world maintenance economics before production deployment.
 
 ---
